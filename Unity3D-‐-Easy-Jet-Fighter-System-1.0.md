@@ -1,4 +1,4 @@
-**### ## # Unity3D - Easy Jet Fighter Complete System 1.0**
+### Unity3D - Easy Jet Fighter Complete System 1.0
 
 Embark on a thrilling flight experience with the Easy Jet Fighter System, a comprehensive and dynamic set of scripts designed to elevate your aerial adventures. Take control of your jet using intuitive keyboard inputs or seamlessly switch to mouse controls for precision maneuvers. Immerse yourself in the sounds of high-speed flight, where the jet's audio dynamically adjusts with acceleration, creating a truly immersive atmosphere.
 
